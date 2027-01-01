@@ -1,6 +1,6 @@
 {
-  "version": "1.2.0",
-  "download_url": "https://pnnk2112003-cmd.github.io/LonXon-Updates/LonXon_Material_Manager_v1.2.0.rbz",
-  "sha256": "87b502976d92401582158e096a9052c1e149482fee5df19bf4153fa7aa8d1f05",
-  "changelog": "Bổ sung cập nhật thông qua SketchUp; kiểm tra phiên bản, tải RBZ, xác minh SHA-256 và cài đặt ngay trong LonXon."
+  "version": "1.3.0",
+  "download_url": "https://pnnk2112003-cmd.github.io/LonXon-Updates/LonXon_Material_Manager_v1.3.0.rbz",
+  "sha256": "3c57da198fd894a5c811dd9d9b2e794bdc552778b053975618e0e3f3d52e05a5",
+  "changelog": "LonXon v1.3.0: Bổ sung nhãn tên chi tiết kết hợp chữ và bảng nhãn trên tấm vật liệu."
 }
