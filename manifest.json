@@ -4,17 +4,3 @@
   "sha256": "3c57da198fd894a5c811dd9d9b2e794bdc552778b053975618e0e3f3d52e05a5",
   "changelog": "LonXon v1.3.0: Bổ sung nhãn tên chi tiết kết hợp chữ và bảng nhãn trên tấm vật liệu."
 }
-{
-  "plugin": "LonXon TuBep",
-  "version": "1.0.0",
-  "download_url": "https://github.com/pnnk2112003-cmd/LonXon-Updates/raw/main/releases/LonXon_TuBep_1.0.0.rbz",
-  "changelog": [
-    "Phát hành LonXon Tủ Bếp 1.0.0",
-    "Tạo tủ bếp MDF và nhôm",
-    "Tùy chỉnh chiều cao tủ",
-    "Tùy chỉnh chiều ngang tủ",
-    "Tùy chỉnh chiều sâu tủ",
-    "Tùy chỉnh độ dày tấm hậu 5-18mm",
-    "Tạo các tấm thùng và đợt ngang"
-  ]
-}
