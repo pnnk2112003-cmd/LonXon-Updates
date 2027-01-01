@@ -1,6 +1,6 @@
 {
   "version": "1.2.0",
-  "download_url": "https://raw.githubusercontent.com/USERNAME/LonXon-Updates/main/releases/LonXon_Material_Manager_v1.2.0.rbz",
+  "download_url": "https://raw.githubusercontent.com/pnnk2112003-cmd/LonXon-Updates/main/releases/LonXon_Material_Manager_v1.2.0.rbz",
   "sha256": "87b502976d92401582158e096a9052c1e149482fee5df19bf4153fa7aa8d1f05",
   "changelog": "Bổ sung tab Cập nhật trong SketchUp; kiểm tra phiên bản, tải RBZ, xác minh SHA-256 và cài đặt ngay trong LonXon."
 }
